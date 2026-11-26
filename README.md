@@ -1,4 +1,4 @@
-# 🧩 52 Problem and Solution
+# 🧩 C Programming Problem Solutions
 
 ![C](https://img.shields.io/badge/Language-C-00599C?style=flat-square&logo=c&logoColor=white)
 ![Level](https://img.shields.io/badge/Level-Beginner-brightgreen?style=flat-square)
