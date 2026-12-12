@@ -1,8 +1,17 @@
 # 🧩 C Programming Problem Solutions
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Level](https://img.shields.io/badge/level-beginner-2f5d50?style=flat-square)
-![Status](https://img.shields.io/badge/status-in_progress-555?style=flat-square)
+<p>
+  <img alt="C" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
+  <img alt="GCC" src="https://img.shields.io/badge/GCC-compiler-4A4A55?style=for-the-badge&logo=gnu&logoColor=white">
+  <img alt="Online judge style" src="https://img.shields.io/badge/online_judge-style-2F5D50?style=for-the-badge&logo=codeforces&logoColor=white">
+  <img alt="Level: beginner" src="https://img.shields.io/badge/level-beginner-3FB950?style=for-the-badge">
+</p>
+<p>
+  <img alt="Book: 52 problems" src="https://img.shields.io/badge/book-52_problems-E8A33D?style=for-the-badge&logo=bookstack&logoColor=white">
+  <img alt="Solved: 12" src="https://img.shields.io/badge/solved-12-3FB950?style=for-the-badge">
+  <img alt="Started: 4" src="https://img.shields.io/badge/started-4-D29922?style=for-the-badge">
+  <img alt="Status: paused" src="https://img.shields.io/badge/status-paused_at_16-6E7681?style=for-the-badge">
+</p>
 
 After learning the basics of C, I started solving problems. These are my solutions, written in the classic online-judge style: read the number of test cases, solve each one and print the answer.
 
