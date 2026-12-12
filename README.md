@@ -19,24 +19,30 @@ The problems come from **"52 Programming Problems and Solutions" (৫২টি �
 
 Every problem has its own folder with a `main.c` inside. When I found a second way to solve one, it's in `main-v2.c`.
 
-| # | Problem | Status |
-| - | ------- | ------ |
-| 01 | [Even or odd](problems/01-even-or-odd) | ✅ |
-| 02 | [Even or odd for huge numbers](problems/02-even-or-odd-big-number) | ✅ |
-| 03 | [Count down from 1000 in rows of five](problems/03-countdown-in-rows) | ✅ |
-| 04 | [All divisors of a number](problems/04-divisors) | ✅ |
-| 05 | [Square star pattern](problems/05-square-pattern) | ✅ |
-| 06 | [Sum of the first and last digit](problems/06-first-and-last-digit-sum) | ✅ + v2 |
-| 07 | [Count words in a line](problems/07-count-words) | ✅ |
-| 08 | [Sort three numbers](problems/08-sort-three-numbers) | ✅ |
-| 09 | [Is it a perfect square?](problems/09-perfect-square) | ✅ + v2 |
-| 10 | [Cricket run rate](problems/10-cricket-run-rate) | ✅ |
-| 11 | [Factorial](problems/11-factorial) | ✅ |
-| 12 | Unfinished | 🚧 |
-| 13 | Unfinished | 🚧 |
-| 14 | [Count a character in a sentence](problems/14-count-character) | ✅ |
-| 15 | Unfinished | 🚧 |
-| 16 | Unfinished | 🚧 |
+| # | Problem | In the book | Status |
+| - | ------- | ----------- | ------ |
+| 01 | [Even or odd](problems/01-even-or-odd) | জোড়-বিজোড় ১ | ✅ |
+| 02 | [Even or odd for huge numbers](problems/02-even-or-odd-big-number) | জোড়-বিজোড় ২ | ✅ |
+| 03 | [Count down from 1000 in rows of five](problems/03-countdown-in-rows) | অধোগামী সংখ্যা | ✅ |
+| 04 | [All divisors of a number](problems/04-divisors) | ভাজক | ✅ |
+| 05 | [Square star pattern](problems/05-square-pattern) | বাক্স ১ | ✅ |
+| 06 | [Sum of the first and last digit](problems/06-first-and-last-digit-sum) | যোগফল নির্ণয় | ✅ + v2 |
+| 07 | [Count the numbers in a line](problems/07-count-numbers) | সংখ্যা গণনা | ✅ |
+| 08 | [Sort three numbers](problems/08-sort-three-numbers) | ছোট থেকে বড় | ✅ |
+| 09 | [Is it a perfect square?](problems/09-perfect-square) | পূর্ণবর্গ সংখ্যা | ✅ + v2 |
+| 10 | [Cricket run rate](problems/10-cricket-run-rate) | রান রেট ১ | ✅ |
+| 11 | [Factorial](problems/11-factorial) | গৌণিক বা ফ্যাক্টরিয়াল | ✅ |
+| 12 | [Factorial of 100](problems/12-factorial-100) | ফ্যাক্টরিয়াল ১০০ | 🚧 |
+| 13 | [Tomi Miya's probability](problems/13-tomi-miyas-probability) | টমি মিয়ার প্রোবাবিলিটি | 🚧 |
+| 14 | [Count a character in a sentence](problems/14-count-character) | অক্ষরের ঘনঘটা | ✅ |
+| 15 | [Count letters](problems/15-count-letters) | অক্ষর গণনা | 🚧 |
+| 16 | [Reverse words](problems/16-reverse-words) | শব্দ বিপর্যয় | 🚧 |
+
+✅ solved · 🚧 started but not finished
+
+### 📌 About the rest of the book
+
+The book has 52 problems, but for some reason I couldn't finish it. I stopped at problem 16, so problems 17 to 52 aren't here. If you're curious about them, grab the book and give them a try. 🙂
 
 ## 🚀 Run a solution
 
